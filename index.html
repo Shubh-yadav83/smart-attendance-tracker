@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Attendance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Smart Attendance Tracker</h1><p id="stats">Loading…</p></header>
+  <main>
+    <section>
+      <h2>Mark attendance</h2>
+      <form id="form">
+        <label>Date <input type="date" id="date" required></label>
+        <label>Student <select id="roll"></select></label>
+        <label>Subject <select id="subject"></select></label>
+        <label>Status <select id="status"><option value="P">Present</option><option value="A">Absent</option></select></label>
+        <button>Save attendance</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section>
+      <h2>Students</h2>
+      <input id="search" placeholder="Search by name or roll number" aria-label="Search students">
+      <table><thead><tr><th>Roll</th><th>Name</th><th>Attendance</th></tr></thead><tbody id="rows"></tbody></table>
+      <p>Rows in red are below 75%.</p>
+    </section>
+    <section>
+      <h2>Charts</h2>
+      <img id="subjectChart" alt="Attendance by subject">
+      <img id="trendChart" alt="Day-wise trend">
+      <img id="studentsChart" alt="Attendance by student">
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
